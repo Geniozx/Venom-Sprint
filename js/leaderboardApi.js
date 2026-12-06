@@ -1,7 +1,14 @@
-const API_BASE_URL =
-  window.location.hostname === "geniozx.github.io"
-    ? "https://venom-sprint-api.onrender.com"
-    : "http://localhost:3000";
+const PRODUCTION_HOSTNAMES = [
+  "geniozx.github.io",
+  "venomsprint.com",
+  "www.venomsprint.com"
+];
+
+const API_BASE_URL = PRODUCTION_HOSTNAMES.includes(
+  window.location.hostname
+)
+  ? "https://venom-sprint-api.onrender.com"
+  : "http://localhost:3000";
 
 async function apiRequest(path, options = {}) {
   const response = await fetch(`${API_BASE_URL}${path}`, {

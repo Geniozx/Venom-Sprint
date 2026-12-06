@@ -1246,3 +1246,35 @@ Future development will focus on continued accessibility improvements, gameplay 
 
 
 
+
+---
+
+## Venom Sprint 2.1 — Custom Domain Migration
+
+**Target domain:** https://venomsprint.com
+
+### Phase 1 — Repository and Deployment Inspection
+
+- Verified the main branch was synchronized with GitHub.
+- Confirmed the existing GitHub Pages frontend and Render backend configuration.
+- Identified hostname-dependent API selection and production CORS requirements.
+- Confirmed no existing CNAME file was configured.
+
+### Phase 2 — API Compatibility Preparation
+
+- Expanded frontend production hostname detection to support:
+  - geniozx.github.io
+  - venomsprint.com
+  - www.venomsprint.com
+- Expanded backend CORS configuration to authorize both custom domain origins.
+- Preserved existing production and local development origins.
+- Retained the existing Render API and PostgreSQL database.
+- No gameplay, scoring, leaderboard schema, or database changes.
+
+**Validation:**
+
+- Root test suite: 43/43 passed.
+- Backend test suite: 11/11 passed.
+- Git diff whitespace validation: passed.
+- Production deployment and CORS verification: pending.
+

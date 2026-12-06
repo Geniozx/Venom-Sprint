@@ -10,13 +10,15 @@ const app = express();
 // Trust Render's immediate reverse proxy.
 app.set("trust proxy", 1);
 
-// Allow requests from local development, GitHub Pages, and Netlify.
+// Allow requests from local development and authorized production origins.
 const allowedOrigins = [
   "http://localhost:5500",
   "http://127.0.0.1:5500",
   "http://localhost:5173",
   "http://127.0.0.1:5173",
   "https://geniozx.github.io",
+  "https://venomsprint.com",
+  "https://www.venomsprint.com",
   "https://eli-rodriguez-portfolio.netlify.app"
 ];
 
