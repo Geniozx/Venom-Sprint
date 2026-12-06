@@ -1468,3 +1468,67 @@ Future development will focus on continued accessibility improvements, gameplay 
 
 **Phase 8 status:** Complete.
 
+
+---
+
+## Phase 9 — Portfolio and Promotional Link Migration
+
+### Completed Integrations
+
+- Developer portfolio updated to use the official game domain.
+- Legacy portfolio-hosted game URLs permanently redirected.
+- Redundant portfolio-hosted game files removed.
+- Rodriguez Legacy Ventures Ventures page updated.
+- Play Venom Sprint, View GitHub, and Get in Touch actions verified.
+- GitHub repository About website URL updated.
+- Linktree game destination updated.
+- Existing social media references updated.
+
+### Deferred Integration
+
+Freelance platform link updates have been intentionally deferred
+until the dedicated freelance platform onboarding initiative.
+
+### Final Production Verification
+
+- Official HTTPS domain returned HTTP 200.
+- HTTP requests permanently redirect to the official HTTPS domain.
+- WWW requests permanently redirect to the apex domain.
+- Legacy GitHub Pages requests permanently redirect to the official domain.
+- Production backend API health check passed.
+- Production PostgreSQL connectivity check passed.
+- All 43 automated regression tests passed.
+- Zero automated test failures.
+- No reported gameplay or integration regressions.
+
+---
+
+## Venom Sprint 2.1 — Custom Domain Migration Complete
+
+**Official website:** https://venomsprint.com/
+
+**Release:** Venom Sprint 2.1
+
+**Completion date:** December 6, 2026
+
+**Migration status:** Complete within the approved active scope.
+
+### Financial Summary
+
+- Original domain registration: $11.17.
+- Additional migration expenses: $0.00.
+- Total direct domain and migration expenses: $11.17.
+
+### Post-Migration Follow-Up
+
+- Monitor Google Search Console indexing and sitemap processing.
+- Monitor production API and database availability.
+- Update freelance platform links during onboarding.
+- Review package version alignment in a future maintenance release.
+- Evaluate leaderboard nickname moderation in a future release.
+
+Venom Sprint 2.1 remains operational as a free browser-based
+arcade game with a global leaderboard.
+
+Future mobile development and monetization initiatives will be
+planned separately under Venom Sprint 3.0.
