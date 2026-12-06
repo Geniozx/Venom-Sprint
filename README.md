@@ -1,4 +1,4 @@
-# 🐍 Venom-Sprint 2.0
+# 🐍 Venom-Sprint 2.1
 
 ### Slither. Survive. Dominate.
 
@@ -8,17 +8,17 @@
 
 ![Venom-Sprint Gameplay](./assets/screenshots/venom-sprint-gameplay-thumbnail.png)
 
-**Venom-Sprint 2.0** is a modern, arcade-inspired Snake game built entirely with **vanilla JavaScript, HTML5, and CSS3**.
+**Venom-Sprint 2.1** is a modern, arcade-inspired Snake game built entirely with **vanilla JavaScript, HTML5, and CSS3**.
 
 Featuring a neon-inspired interface, responsive game board, dynamic difficulty, and interactive player controls, Venom-Sprint brings a fresh visual experience to the classic Snake game.
 
-Venom-Sprint 2.0 is a portfolio-ready browser game showcasing modular JavaScript architecture, HTML5 Canvas rendering, responsive design, accessibility improvements, arcade audio, customizable visual settings, and automated regression testing.
+Venom-Sprint 2.1 is a portfolio-ready browser game showcasing modular JavaScript architecture, HTML5 Canvas rendering, responsive design, accessibility improvements, arcade audio, customizable visual settings, a global leaderboard, and automated regression testing.
 
 ## 🎮 Live Demo
 
-Play Venom-Sprint 2.0 directly in your browser:
+Play Venom-Sprint 2.1 directly in your browser:
 
-**[Play Venom-Sprint 2.0](https://geniozx.github.io/Venom-Sprint/)**
+**[Play Venom-Sprint 2.1](https://venomsprint.com/)**
 
 No installation required. Supports desktop and mobile devices.
 
@@ -777,7 +777,7 @@ Phase 5 transforms Venom-Sprint into a polished, portfolio-ready arcade game wit
 
 ---
 
-## Venom-Sprint 2.1 — Improvements & Enhancements 🚧
+## Venom-Sprint 2.1 — Improvements & Enhancements ✅
 
 Venom-Sprint 2.1 builds upon the completed 2.0 release, focusing on improved mobile compatibility, more responsive controls, balanced gameplay progression, and expanded competitive features.
 
@@ -1413,4 +1413,58 @@ Future development will focus on continued accessibility improvements, gameplay 
 **Phase 7I status:** Complete.
 
 **Phase 7 — SEO and Discoverability:** Complete.
+
+
+### Phase 8 — Final Documentation and Release Verification
+
+#### Documentation Audit
+
+- Audited all production and legacy domain references.
+- Updated the primary README heading and introduction to version 2.1.
+- Updated the primary live demo link to https://venomsprint.com/.
+- Added the global leaderboard to the project introduction.
+- Preserved historical version 2.0 release documentation.
+- Retained legacy frontend hostname and CORS compatibility.
+- Confirmed completion of the version 2.1 enhancements.
+
+#### Final Production Verification
+
+- Primary HTTPS domain returned HTTP 200.
+- HTTP requests redirected to HTTPS with HTTP 301.
+- WWW domain redirected to the primary domain with HTTP 301.
+- Legacy GitHub Pages URL redirected to the primary domain with HTTP 301.
+- Production API health endpoint returned HTTP 200.
+- Production database health endpoint confirmed connectivity.
+- Global leaderboard returned ten ranked records.
+- Confirmed previously submitted scores remained available.
+- Verified the production CNAME configuration.
+
+#### Final Quality Assurance
+
+- Automated regression tests: 43/43 passed.
+- Desktop gameplay validation: 10/10 passed.
+- Mobile gameplay validation: 16/16 passed.
+- Local SEO browser validation: 7/7 passed.
+- Production SEO resource validation: 8/8 passed.
+- Production visual validation: 6/6 passed.
+- No migration-related regressions reported.
+- Git whitespace validation passed.
+
+#### Post-Migration Follow-Up
+
+- Monitor Google indexing and sitemap processing.
+- Monitor production API and database availability.
+- Review leaderboard nickname moderation during version 3.0 development.
+- Review package version alignment during a future release.
+- Update portfolio and promotional links during Phase 9.
+
+**Official production URL:** https://venomsprint.com/
+
+**Release version:** Venom-Sprint 2.1
+
+**Verification date:** December 6, 2026
+
+**Additional migration expenses:** $0.00
+
+**Phase 8 status:** Complete.
 
